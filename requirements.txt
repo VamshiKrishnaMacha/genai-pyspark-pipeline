@@ -1,0 +1,7 @@
+pyspark==3.5.0
+pandas>=2.2.0
+numpy>=1.24.0
+faker>=20.0.0
+tqdm>=4.66.0
+pytest>=7.4.0
+pytest-spark>=0.6.0
