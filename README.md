@@ -7,6 +7,33 @@
 </p>
 <p align="center"><a href="#implementation-snapshot"><img alt="Explore" src="https://img.shields.io/badge/EXPLORE-SYSTEM-0f766e?style=for-the-badge"></a> <a href="#project-navigation"><img alt="Source" src="https://img.shields.io/badge/BROWSE-SOURCE-2563eb?style=for-the-badge"></a> <a href="https://github.com/VamshiKrishnaMacha/genai-pyspark-pipeline/issues"><img alt="Issues" src="https://img.shields.io/badge/OPEN-ISSUES-334155?style=for-the-badge"></a></p>
 
+## Engineering case study
+
+<p align="center"><img src="docs/engineering-blueprint.svg" width="100%" alt="Distributed Analytics Engineering: implementation blueprint and configuration"></p>
+
+A local Spark analytics project implementing synthetic e-commerce data generation, columnar persistence, relational transformations and analytical aggregation.
+
+<p align="center"><a href="#implementation-evidence"><img src="https://img.shields.io/badge/IMPLEMENTATION-EVIDENCE-0F766E?style=for-the-badge" alt="Implementation evidence"></a> <a href="#validation-and-engineering-roadmap"><img src="https://img.shields.io/badge/VALIDATION-ROADMAP-2563EB?style=for-the-badge" alt="Validation roadmap"></a> <a href="https://github.com/VamshiKrishnaMacha/genai-pyspark-pipeline"><img src="https://img.shields.io/badge/EXPLORE-SOURCE-334155?style=for-the-badge&logo=github" alt="Source repository"></a></p>
+
+### Implementation evidence
+
+| Engineering component | Evidence in repository |
+|---|---|
+| **Synthetic data** | Faker identities, UUID entity identifiers, Pareto order-frequency modelling |
+| **Storage** | Spark DataFrames saved to local Parquet; customers, products, orders |
+| **Computation** | DataFrame joins, groupBy, aggregate, sorting and window operations |
+| **Analytical layer** | Customer spending, product category revenue and order metrics |
+
+### Validation and engineering roadmap
+
+Counts are generation targets, not benchmark results. The analytics runner imports SalesAnalytics while the inspected module exposes SparkAnalytics; validate entry-point compatibility before claiming reproducibility. Proposed next steps: schema contracts, partition pruning, Spark UI profiling, data quality tests and orchestration.
+
+### Technical competencies and search keywords
+
+Apache Spark, PySpark, Distributed Data Processing, Data Engineering, ETL, Parquet, Columnar Storage, DataFrame API, Spark SQL, Relational Joins, Window Functions, Aggregation, Synthetic Data, Faker, NumPy, Revenue Analytics, Data Modelling.
+
+---
+
 ## Implementation snapshot
 
 <p align="center"><img src="docs/project-analysis.svg" alt="SYNTHETIC E-COMMERCE / INPUT SCALE" width="100%"></p>
