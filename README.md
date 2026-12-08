@@ -9,6 +9,11 @@
 
 ## Implementation snapshot
 
+<p align="center"><img src="docs/project-analysis.svg" alt="SYNTHETIC E-COMMERCE / INPUT SCALE" width="100%"></p>
+
+*The figures are the current generator configuration, not measured data volumes or benchmark results.*
+
+
 | Component | Implementation |
 |---|---|
 | Input | Synthetic customers, products and orders using Faker and NumPy |
