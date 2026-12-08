@@ -7,6 +7,33 @@
 </p>
 <p align="center"><a href="#implementation-snapshot"><img alt="Explore" src="https://img.shields.io/badge/EXPLORE-SYSTEM-0f766e?style=for-the-badge"></a> <a href="#project-navigation"><img alt="Source" src="https://img.shields.io/badge/BROWSE-SOURCE-2563eb?style=for-the-badge"></a> <a href="https://github.com/VamshiKrishnaMacha/genai-pyspark-pipeline/issues"><img alt="Issues" src="https://img.shields.io/badge/OPEN-ISSUES-334155?style=for-the-badge"></a></p>
 
+## From problem to solution
+
+<p align="center"><img src="assets/cinematic-storyboard.svg" width="100%" alt="Turn fragmented records into insight. — visual explanation of the problem, mechanism and output"></p>
+
+### The problem
+
+Raw commerce records are useful only when entities can be linked consistently. Customer behavior and revenue questions require joining orders, products and customer attributes.
+
+### The solution
+
+A synthetic data generator creates relational entities, a local Spark session writes Parquet datasets, and analytics modules express joins, aggregations and window operations. This is a local engineering demonstration, not a measured distributed production workload.
+
+### Understand the mechanism
+
+| Stage | Implementation and interpretation |
+|---|---|
+| **Entity generation** | Faker and NumPy; UUIDs, product categories and Pareto-inspired order frequency. |
+| **Storage** | main.py writes customers, products and orders as local Parquet datasets. |
+| **Transformations** | Spark DataFrame joins, groupBy, aggregate expressions and window imports. |
+| **Validation** | The existing analytics runner and class interface require compatibility checks; verify schema, row counts and physical plans before claiming scale. |
+
+<p align="center"><a href="main.py"><img alt="Generator entry point" src="https://img.shields.io/badge/Generator%20entry%20point-0f766e?style=for-the-badge"></a> <a href="src/spark_analytics.py"><img alt="Analytics source" src="https://img.shields.io/badge/Analytics%20source-315ca8?style=for-the-badge"></a> <a href="src/data_generator.py"><img alt="Data generator" src="https://img.shields.io/badge/Data%20generator-334155?style=for-the-badge"></a></p>
+
+*Illustrative entities and output chart are symbolic, not measured data or business outcomes.*
+
+---
+
 ## Engineering case study
 
 <p align="center"><img src="docs/engineering-blueprint.svg" width="100%" alt="Distributed Analytics Engineering: implementation blueprint and configuration"></p>
